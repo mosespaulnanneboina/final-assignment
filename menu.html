@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu &amp; Takeaway Pre-Order | Banyan &amp; Bean Hyderabad</title>
+  <meta name="description" content="Browse specialty coffee, Irani chai, cold brews, eggless bakes, and gift tins at Banyan &amp; Bean, Jubilee Hills, Hyderabad." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,0..100;1,9..144,300..800,0..100&family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-bar">
+    Pre-order online &amp; skip the morning queue · <span>Pickup at Plot 42, Road No. 36, Jubilee Hills</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Banyan and Bean Home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>
+          Banyan &amp; Bean
+          <span class="brand-sub">Hyderabad · Est. 2021</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" class="active" aria-current="page">Menu &amp; Pre-Order</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="gallery.html">Gallery &amp; Events</a></li>
+          <li><a href="quiz.html">Brew Quiz</a></li>
+          <li><a href="contact.html">Visit &amp; Book</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="contact.html#reserve">Reserve Table</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="roots" data-h="320" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow">All-Day Menu</span>
+        <h1>Brewed to order, baked every sunrise</h1>
+        <p>Filter by category or dietary preference, search for flavours, and build a takeaway pickup bag with live INR + 5% GST calculation.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filter & Search Controls -->
+        <div class="menu-toolbar">
+          <div class="filter-pills" role="group" aria-label="Menu categories">
+            <button class="pill-btn active" type="button" data-filter-category="all">All Items</button>
+            <button class="pill-btn" type="button" data-filter-category="hot">Hot Brews &amp; Chai</button>
+            <button class="pill-btn" type="button" data-filter-category="cold">Cold Brews</button>
+            <button class="pill-btn" type="button" data-filter-category="bakes">Fresh Bakes</button>
+            <button class="pill-btn" type="button" data-filter-category="gifts">Gift Tins</button>
+          </div>
+
+          <div class="search-box">
+            <label for="menu-search" class="skip-link">Search menu items</label>
+            <input id="menu-search" type="search" placeholder="Search chai, croissant, matcha..." />
+          </div>
+        </div>
+
+        <div class="filter-pills" role="group" aria-label="Dietary preference" style="margin-bottom: 1.75rem;">
+          <button class="pill-btn active" type="button" data-filter-diet="all">All Dietary</button>
+          <button class="pill-btn" type="button" data-filter-diet="eggless">100% Eggless</button>
+          <button class="pill-btn" type="button" data-filter-diet="signature">House Signatures</button>
+        </div>
+
+        <div class="menu-layout">
+          <!-- Menu Items Grid -->
+          <div>
+            <div class="menu-grid" id="menu-cards">
+              <!-- 1 -->
+              <article class="card menu-card" data-category="hot" data-diet="eggless,signature">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1561522983-385a76fbb4cb?auto=format&fit=crop&w=800&q=80" alt="Araku Valley Pour-Over coffee" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag tag-accent">Signature</span>
+                    <span class="price">₹240</span>
+                  </div>
+                  <h3>Araku Valley Pour-Over</h3>
+                  <p>Light-medium V60 brew from Eastern Ghats single-estate arabica with toasted almond &amp; jaggery notes.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless · Vegan</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="araku-pourover" data-name="Araku Valley Pour-Over" data-price="240">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 2 -->
+              <article class="card menu-card" data-category="hot" data-diet="eggless">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1520209268518-aec60b8bb5ca?auto=format&fit=crop&w=800&q=80" alt="Classic South Indian Filter Kaapi" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag">Hot Brew</span>
+                    <span class="price">₹160</span>
+                  </div>
+                  <h3>Classic Madras Filter Kaapi</h3>
+                  <p>80:20 Chikmagalur peaberry and roasted chicory decoction frothed in traditional brass davara.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="filter-kaapi" data-name="Classic Madras Filter Kaapi" data-price="160">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 3 -->
+              <article class="card menu-card" data-category="hot" data-diet="eggless,signature">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1769986824680-9dcce061dde2?auto=format&fit=crop&w=800&q=80" alt="Jubilee Cinnamon Cortado" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag tag-accent">Signature</span>
+                    <span class="price">₹210</span>
+                  </div>
+                  <h3>Jubilee Cinnamon Cortado</h3>
+                  <p>Double ristretto topped with silky steamed milk and aromatic Tellicherry cinnamon dust.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="cinnamon-cortado" data-name="Jubilee Cinnamon Cortado" data-price="210">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 4 -->
+              <article class="card menu-card" data-category="hot" data-diet="eggless,signature">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1768319303689-610f2cd83a3a?auto=format&fit=crop&w=800&q=80" alt="Zafrani Irani Chai Pot" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag">Hyderabadi Classic</span>
+                    <span class="price">₹180</span>
+                  </div>
+                  <h3>Zafrani Irani Chai Pot</h3>
+                  <p>Slow-reduced Assam tea with Pampore saffron, crushed green cardamom, and rich khoya finish.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="irani-chai" data-name="Zafrani Irani Chai Pot" data-price="180">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 5 -->
+              <article class="card menu-card" data-category="cold" data-diet="eggless">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1692299108834-038511803008?auto=format&fit=crop&w=800&q=80" alt="18-Hour Chikmagalur Cold Brew" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag">Cold Brew</span>
+                    <span class="price">₹230</span>
+                  </div>
+                  <h3>18-Hour Chikmagalur Cold Brew</h3>
+                  <p>Steeped slow in chilled filtered water for smooth cocoa sweetness and zero bitterness.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless · Vegan</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="cold-brew" data-name="18-Hour Cold Brew" data-price="230">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 6 -->
+              <article class="card menu-card" data-category="cold" data-diet="eggless,signature">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1777372446417-ce1188e1a397?auto=format&fit=crop&w=800&q=80" alt="Kokum Espresso Tonic" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag tag-accent">Signature</span>
+                    <span class="price">₹260</span>
+                  </div>
+                  <h3>Kokum &amp; Espresso Tonic</h3>
+                  <p>House-made Konkan kokum reduction layered over sparkling botanical tonic and espresso.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless · Vegan</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="kokum-tonic" data-name="Kokum & Espresso Tonic" data-price="260">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 7 -->
+              <article class="card menu-card" data-category="cold" data-diet="eggless">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1561766859-f29422062842?auto=format&fit=crop&w=800&q=80" alt="Iced Jaggery Vanilla Latte" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag">Cold Brew</span>
+                    <span class="price">₹250</span>
+                  </div>
+                  <h3>Iced Jaggery Vanilla Latte</h3>
+                  <p>Double espresso shaken over ice with organic palm jaggery syrup and oat or dairy milk.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="jaggery-latte" data-name="Iced Jaggery Latte" data-price="250">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 8 -->
+              <article class="card menu-card" data-category="bakes" data-diet="eggless,signature">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=800&q=80" alt="Osmania Butter Croissant" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag tag-accent">Signature</span>
+                    <span class="price">₹190</span>
+                  </div>
+                  <h3>Osmania Butter Croissant</h3>
+                  <p>Crisp golden pastry laminated with cultured butter and dusted with salted cardamom sugar.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="osmania-croissant" data-name="Osmania Butter Croissant" data-price="190">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 9 -->
+              <article class="card menu-card" data-category="bakes" data-diet="eggless">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1542691505-5599a182d9c7?auto=format&fit=crop&w=800&q=80" alt="Pistachio and Rose Danish" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag">Fresh Bake</span>
+                    <span class="price">₹240</span>
+                  </div>
+                  <h3>Pistachio &amp; Rose Swirl</h3>
+                  <p>Twice-baked pastry filled with roasted Iranian pistachio frangipane and rosewater glaze.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="pistachio-swirl" data-name="Pistachio & Rose Swirl" data-price="240">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 10 -->
+              <article class="card menu-card" data-category="bakes" data-diet="eggless,signature">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80" alt="70% Idukki Ganache Tart" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag tag-accent">Signature</span>
+                    <span class="price">₹260</span>
+                  </div>
+                  <h3>70% Idukki Ganache Tart</h3>
+                  <p>Silky single-origin Kerala dark chocolate ganache finished with flaky sea salt.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="ganache-tart" data-name="70% Idukki Ganache Tart" data-price="260">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 11 -->
+              <article class="card menu-card" data-category="bakes" data-diet="eggless">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1649946818197-eef428feb811?auto=format&fit=crop&w=800&q=80" alt="Espresso Fudge Brownie" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag">Fresh Bake</span>
+                    <span class="price">₹175</span>
+                  </div>
+                  <h3>Espresso Walnut Brownie</h3>
+                  <p>Chewy crinkle-top brownie infused with house espresso shot and toasted Kashmir walnuts.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="espresso-brownie" data-name="Espresso Walnut Brownie" data-price="175">+ Add</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 12 -->
+              <article class="card menu-card" data-category="gifts" data-diet="eggless,signature">
+                <div class="card-media">
+                  <img src="https://images.unsplash.com/photo-1516054575922-f0b8eeadec1a?auto=format&fit=crop&w=800&q=80" alt="The Deccan Roast and Cookie Gift Tin" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span class="tag tag-accent">Gift Hamper</span>
+                    <span class="price">₹950</span>
+                  </div>
+                  <h3>Deccan Roast &amp; Cookie Tin</h3>
+                  <p>250g freshly roasted Araku whole beans paired with 12 cardamom-Osmania butter shortbreads.</p>
+                  <div class="card-footer-action">
+                    <span class="tag tag-veg">Eggless · Gift Box</span>
+                    <button class="btn btn-primary btn-sm add-to-bag-btn" type="button" data-id="gift-tin" data-name="Deccan Roast & Cookie Tin" data-price="950">+ Add</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="confirmation-box" id="menu-empty" hidden>
+              No menu items matched your search or filter. Try clearing the search box or choosing “All Items”.
+            </div>
+          </div>
+
+          <!-- Interactive Takeaway Bag -->
+          <aside class="bag-panel" aria-label="Takeaway pickup bag">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+              <h2 style="font-size: 1.35rem; margin: 0;">Pickup Bag (<span id="bag-count">0</span>)</h2>
+              <button class="btn btn-secondary btn-sm" id="clear-bag-btn" type="button">Clear</button>
+            </div>
+            <p style="font-size: 0.85rem; margin-top: 0.35rem;">Ready in 15 mins at Road No. 36 counter.</p>
+
+            <div class="bag-items" id="bag-items"></div>
+
+            <div class="bag-summary">
+              <div class="bag-row">
+                <span>Subtotal</span>
+                <span id="bag-subtotal">₹0</span>
+              </div>
+              <div class="bag-row">
+                <span>GST (5%)</span>
+                <span id="bag-gst">₹0</span>
+              </div>
+              <div class="bag-row bag-total">
+                <span>Total Payable</span>
+                <span id="bag-total">₹0</span>
+              </div>
+            </div>
+
+            <button class="btn btn-primary" id="checkout-btn" type="button" style="width: 100%; margin-top: 1rem;">
+              Confirm Pickup Request
+            </button>
+
+            <div class="confirmation-box" id="order-confirmation" hidden></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Banyan &amp; Bean</h3>
+          <p>Neighbourhood specialty café &amp; artisan bakehouse in the heart of Jubilee Hills, Hyderabad.</p>
+          <p style="margin-top: 0.75rem;">Instagram: @banyanandbean.hyd</p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu &amp; Pre-Order</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="gallery.html">Gallery &amp; Events</a></li>
+            <li><a href="quiz.html">Brew Quiz</a></li>
+          <li><a href="contact.html">Visit &amp; Book</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Opening Hours</h4>
+          <ul class="footer-links">
+            <li>Tue – Sun: 8:00 AM – 10:30 PM</li>
+            <li>Monday: 9:00 AM – 9:00 PM</li>
+            <li>Fresh Bakes: 8:00 AM &amp; 4:00 PM</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Find Us</h4>
+          <p>Plot 42, Road No. 36, Jubilee Hills,<br />Hyderabad, Telangana 500033</p>
+          <p style="margin-top: 0.5rem;">+91 40 2355 4819 · +91 98490 72341<br />hello@banyanandbean.in</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Banyan &amp; Bean Café &amp; Bakehouse, Hyderabad.</span>
+        <span>Roasted and baked in Jubilee Hills.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

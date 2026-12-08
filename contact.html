@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Us &amp; Book a Table | Banyan &amp; Bean Hyderabad</title>
+  <meta name="description" content="Find directions to Banyan &amp; Bean at Plot 42, Road No. 36, Jubilee Hills, Hyderabad. Reserve a table online or read our FAQs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,0..100;1,9..144,300..800,0..100&family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-bar">
+    5 mins from Peddamma Gudi Metro &amp; KBR Park · <span>Plot 42, Road No. 36, Jubilee Hills, Hyderabad</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Banyan and Bean Home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>
+          Banyan &amp; Bean
+          <span class="brand-sub">Hyderabad · Est. 2021</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu &amp; Pre-Order</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="gallery.html">Gallery &amp; Events</a></li>
+          <li><a href="quiz.html">Brew Quiz</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Visit &amp; Book</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#reserve">Reserve Table</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="roots" data-h="320" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow">Visit &amp; Reservations</span>
+        <h1>Find us in Jubilee Hills</h1>
+        <p>Drop in for a quiet morning pour-over, reserve a shaded courtyard table for weekend brunch, or reach out for custom gift hampers.</p>
+      </div>
+    </section>
+
+    <section class="section" id="reserve">
+      <div class="container contact-grid">
+        <!-- Address & Map -->
+        <div class="info-card">
+          <h2>Café Details</h2>
+          <p>Walk-ins are always welcome. Reservations hold your table for up to 15 minutes.</p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <strong>Address</strong>
+              <span>Plot 42, Road No. 36, Jubilee Hills,<br />Hyderabad, Telangana 500033</span>
+            </div>
+            <div class="info-item">
+              <strong>Nearest Landmark &amp; Metro</strong>
+              <span>350 m from Peddamma Gudi Metro (Blue Line) · Opposite KBR Park North Lane</span>
+            </div>
+            <div class="info-item">
+              <strong>Phone &amp; WhatsApp</strong>
+              <span>+91 40 2355 4819 · +91 98490 72341</span>
+            </div>
+            <div class="info-item">
+              <strong>Email &amp; Hours</strong>
+              <span>hello@banyanandbean.in<br />Tue–Sun: 8:00 AM – 10:30 PM | Mon: 9:00 AM – 9:00 PM</span>
+            </div>
+          </div>
+
+          <iframe
+            class="map-frame"
+            title="Map of Jubilee Hills, Hyderabad"
+            loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=78.3960%2C17.4235%2C78.4190%2C17.4415&amp;layer=mapnik&amp;marker=17.4326%2C78.4071">
+          </iframe>
+          <p style="font-size: 0.84rem; margin-top: 0.65rem;">
+            <a href="https://www.openstreetmap.org/?mlat=17.4326&amp;mlon=78.4071#map=16/17.4326/78.4071" target="_blank" rel="noopener noreferrer" style="color: var(--terracotta); font-weight: 600;">
+              Open larger Hyderabad map ↗
+            </a>
+          </p>
+        </div>
+
+        <!-- Table Reservation Form -->
+        <div class="form-card">
+          <h2>Reserve a Table</h2>
+          <p>Book courtyard, indoor work-table, or verandah seating in under a minute.</p>
+
+          <form id="booking-form" novalidate style="margin-top: 1.25rem;">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="res-name">Full Name *</label>
+                <input id="res-name" type="text" placeholder="e.g. Karthikeya Varma" required />
+                <span class="form-error" id="err-name"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-phone">Mobile Number *</label>
+                <input id="res-phone" type="tel" placeholder="+91 98490 12345" required />
+                <span class="form-error" id="err-phone"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-email">Email Address *</label>
+                <input id="res-email" type="email" placeholder="you@example.com" required />
+                <span class="form-error" id="err-email"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-guests">Party Size</label>
+                <select id="res-guests">
+                  <option value="1">1 Guest (Solo Work)</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="4">3 – 4 Guests</option>
+                  <option value="6">5 – 6 Guests</option>
+                  <option value="8">7 – 8 Guests (Group Table)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="res-date">Preferred Date *</label>
+                <input id="res-date" type="date" required />
+                <span class="form-error" id="err-date"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-time">Time Slot</label>
+                <select id="res-time">
+                  <option value="8:30 AM">8:30 AM (Morning Bakes)</option>
+                  <option value="11:00 AM">11:00 AM (Mid-Morning)</option>
+                  <option value="1:30 PM">1:30 PM (Afternoon)</option>
+                  <option value="5:00 PM" selected>5:00 PM (Evening Chai)</option>
+                  <option value="7:30 PM">7:30 PM (Courtyard Lights)</option>
+                </select>
+              </div>
+
+              <div class="form-field full">
+                <label for="res-seating">Seating Zone</label>
+                <select id="res-seating">
+                  <option value="Banyan Courtyard Patio">Banyan Courtyard Patio (Pet-friendly)</option>
+                  <option value="Indoor AC Work Zone">Indoor AC Work Zone (Power Sockets)</option>
+                  <option value="Kota Stone Verandah">Kota Stone Verandah</option>
+                </select>
+              </div>
+
+              <div class="form-field full">
+                <label for="res-notes">Special Requests (Optional)</label>
+                <textarea id="res-notes" rows="3" placeholder="Birthday pastry note, wheelchair access, or corporate gift hamper inquiry..."></textarea>
+              </div>
+
+              <div class="form-field full">
+                <button class="btn btn-primary" type="submit">Confirm Table Reservation</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="confirmation-box" id="booking-confirmation" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Quick Answers</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              <span>Is there parking near your Road No. 36 café?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes! We have complimentary two-wheeler and 6-car valet bays right outside Plot 42, and we are a 4-minute walk from Peddamma Gudi Metro station.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              <span>Are your pastries and cakes eggless?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes, 100% of our croissants, tarts, brownies, and cookie tins are freshly baked completely eggless, and we offer oat &amp; almond milk for all espresso drinks at no extra surcharge.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              <span>Can I bring my laptop for a few hours of work?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Of course! Our Indoor AC Work Zone features shared oak tables, individual power sockets, and free 200 Mbps Wi-Fi with every beverage order.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              <span>Do you take bulk orders for gift tins in Hyderabad?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes, we prepare custom Deccan Roast &amp; Cookie Tin boxes for weddings, college fests, and office events across Hyderabad with 48 hours’ notice.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Banyan &amp; Bean</h3>
+          <p>Neighbourhood specialty café &amp; artisan bakehouse in the heart of Jubilee Hills, Hyderabad.</p>
+          <p style="margin-top: 0.75rem;">Instagram: @banyanandbean.hyd</p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu &amp; Pre-Order</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="gallery.html">Gallery &amp; Events</a></li>
+            <li><a href="quiz.html">Brew Quiz</a></li>
+          <li><a href="contact.html">Visit &amp; Book</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Opening Hours</h4>
+          <ul class="footer-links">
+            <li>Tue – Sun: 8:00 AM – 10:30 PM</li>
+            <li>Monday: 9:00 AM – 9:00 PM</li>
+            <li>Fresh Bakes: 8:00 AM &amp; 4:00 PM</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Find Us</h4>
+          <p>Plot 42, Road No. 36, Jubilee Hills,<br />Hyderabad, Telangana 500033</p>
+          <p style="margin-top: 0.5rem;">+91 40 2355 4819 · +91 98490 72341<br />hello@banyanandbean.in</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Banyan &amp; Bean Café &amp; Bakehouse, Hyderabad.</span>
+        <span>Roasted and baked in Jubilee Hills.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

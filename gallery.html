@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery &amp; Weekend Events | Banyan &amp; Bean Hyderabad</title>
+  <meta name="description" content="Explore photos of our Jubilee Hills café courtyard, freshly baked croissants, and RSVP to weekend coffee workshops and acoustic nights." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,0..100;1,9..144,300..800,0..100&family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-bar">
+    Weekend Brew Lab &amp; Acoustic Evenings · <span>Every Saturday &amp; Sunday at Jubilee Hills</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Banyan and Bean Home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>
+          Banyan &amp; Bean
+          <span class="brand-sub">Hyderabad · Est. 2021</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu &amp; Pre-Order</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="gallery.html" class="active" aria-current="page">Gallery &amp; Events</a></li>
+          <li><a href="quiz.html">Brew Quiz</a></li>
+          <li><a href="contact.html">Visit &amp; Book</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="contact.html#reserve">Reserve Table</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="roots" data-h="320" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow">Inside Road No. 36</span>
+        <h1>Mornings, bakes &amp; community nights</h1>
+        <p>Click any photograph to open the full-screen lightbox viewer, or filter by coffee, bakes, and our Jubilee Hills space.</p>
+      </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-pills" role="group" aria-label="Gallery category filter" style="justify-content: center; margin-bottom: 2rem;">
+          <button class="pill-btn active" type="button" data-gallery-filter="all">All Moments</button>
+          <button class="pill-btn" type="button" data-gallery-filter="brews">Coffee &amp; Roasts</button>
+          <button class="pill-btn" type="button" data-gallery-filter="bakes">Pastry Kitchen</button>
+          <button class="pill-btn" type="button" data-gallery-filter="space">Café Space</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <button class="gallery-item" type="button" data-category="brews" data-title="Morning Latte Pour" data-sub="Araku espresso & velvety microfoam at our Road No. 36 bar">
+            <img src="https://images.unsplash.com/photo-1561522983-385a76fbb4cb?auto=format&fit=crop&w=900&q=80" alt="Barista pouring latte art at Banyan and Bean" loading="lazy" />
+            <div class="gallery-caption">
+              <strong>Morning Latte Pour</strong>
+              <span>Coffee &amp; Roasts</span>
+            </div>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="bakes" data-title="Osmania Butter Croissants" data-sub="Golden cardamom-sugar lamination fresh out at 8:00 AM">
+            <img src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=900&q=80" alt="Freshly baked butter croissants on wooden board" loading="lazy" />
+            <div class="gallery-caption">
+              <strong>Osmania Butter Croissants</strong>
+              <span>Pastry Kitchen</span>
+            </div>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="space" data-title="The Espresso Counter" data-sub="Restored Kota stone and warm teak inside our Jubilee Hills bungalow">
+            <img src="https://images.unsplash.com/photo-1768319303689-610f2cd83a3a?auto=format&fit=crop&w=900&q=80" alt="Espresso bar counter inside the cafe" loading="lazy" />
+            <div class="gallery-caption">
+              <strong>The Espresso Counter</strong>
+              <span>Café Space</span>
+            </div>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="bakes" data-title="Afternoon Pastry Display" data-sub="100% eggless danishes, tarts, and brownies refreshed at 4:00 PM">
+            <img src="https://images.unsplash.com/photo-1542691505-5599a182d9c7?auto=format&fit=crop&w=900&q=80" alt="Assorted pastries in the bakery glass display" loading="lazy" />
+            <div class="gallery-caption">
+              <strong>Afternoon Pastry Display</strong>
+              <span>Pastry Kitchen</span>
+            </div>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="brews" data-title="Tuesday Micro-Batch Roast" data-sub="Single-estate beans cupped weekly for peak aroma">
+            <img src="https://images.unsplash.com/photo-1692299108834-038511803008?auto=format&fit=crop&w=900&q=80" alt="Freshly roasted coffee beans on wooden table" loading="lazy" />
+            <div class="gallery-caption">
+              <strong>Tuesday Micro-Batch Roast</strong>
+              <span>Coffee &amp; Roasts</span>
+            </div>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="space" data-title="Menu Board & Reading Nook" data-sub="Quiet corner tables beside our daily handwritten brew board">
+            <img src="https://images.unsplash.com/photo-1777372446417-ce1188e1a397?auto=format&fit=crop&w=900&q=80" alt="Cafe interior menu board with seating" loading="lazy" />
+            <div class="gallery-caption">
+              <strong>Menu Board &amp; Nook</strong>
+              <span>Café Space</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekend Community Events -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Community Calendar</span>
+          <h2>Upcoming Hyderabad gatherings</h2>
+          <p>Free for neighbours and regulars—tap below to reserve your seat at the courtyard.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="pillar-card reveal">
+            <span class="tag tag-accent" style="margin-bottom: 0.75rem;">Sat · 10:00 AM – 11:30 AM</span>
+            <h3>Manual Pour-Over Brew Lab</h3>
+            <p>Learn V60 water temperature, grind size, and Araku tasting notes with Head Barista Zoya Begum. Includes a 100g sample bag.</p>
+            <button class="btn btn-secondary btn-sm rsvp-btn" type="button" data-event="Manual Pour-Over Brew Lab" style="margin-top: 1rem;">Reserve Free Spot</button>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="tag tag-accent" style="margin-bottom: 0.75rem;">Sun · 6:30 PM – 8:30 PM</span>
+            <h3>Banyan Courtyard Acoustic &amp; Chai</h3>
+            <p>Unplugged indie guitar and Deccani ghazal sets under warm fairy lights with unlimited Zafrani Irani Chai refills.</p>
+            <button class="btn btn-secondary btn-sm rsvp-btn" type="button" data-event="Courtyard Acoustic & Chai" style="margin-top: 1rem;">Reserve Free Spot</button>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="tag tag-accent" style="margin-bottom: 0.75rem;">Next Sat · 4:00 PM – 6:00 PM</span>
+            <h3>Silent Book Club Hyderabad</h3>
+            <p>Bring whatever you are reading for 45 minutes of quiet courtyard reading, followed by optional chats over brownies.</p>
+            <button class="btn btn-secondary btn-sm rsvp-btn" type="button" data-event="Silent Book Club Hyderabad" style="margin-top: 1rem;">Reserve Free Spot</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image preview">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">×</button>
+      <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous photo">‹</button>
+      <img id="lightbox-img" src="" alt="" />
+      <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next photo">›</button>
+      <div class="lightbox-text">
+        <strong id="lightbox-title"></strong>
+        <p id="lightbox-sub" style="color: #e4d8c8; margin-top: 0.25rem;"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Banyan &amp; Bean</h3>
+          <p>Neighbourhood specialty café &amp; artisan bakehouse in the heart of Jubilee Hills, Hyderabad.</p>
+          <p style="margin-top: 0.75rem;">Instagram: @banyanandbean.hyd</p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu &amp; Pre-Order</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="gallery.html">Gallery &amp; Events</a></li>
+            <li><a href="quiz.html">Brew Quiz</a></li>
+          <li><a href="contact.html">Visit &amp; Book</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Opening Hours</h4>
+          <ul class="footer-links">
+            <li>Tue – Sun: 8:00 AM – 10:30 PM</li>
+            <li>Monday: 9:00 AM – 9:00 PM</li>
+            <li>Fresh Bakes: 8:00 AM &amp; 4:00 PM</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Find Us</h4>
+          <p>Plot 42, Road No. 36, Jubilee Hills,<br />Hyderabad, Telangana 500033</p>
+          <p style="margin-top: 0.5rem;">+91 40 2355 4819 · +91 98490 72341<br />hello@banyanandbean.in</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Banyan &amp; Bean Café &amp; Bakehouse, Hyderabad.</span>
+        <span>Roasted and baked in Jubilee Hills.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
